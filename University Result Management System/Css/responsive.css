@@ -1,0 +1,61 @@
+/* ============================
+   Responsive CSS
+   ============================ */
+
+/* Small devices (max-width: 576px) */
+@media (max-width: 576px) {
+  /* Navbar */
+  .navbar h2, 
+  .navbar-section h4 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  /* Login Page */
+  .loginpage .mainpage {
+    padding: 20px;
+  }
+
+  /* Dashboard */
+  .dashboard {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+  }
+  .sidebar ul {
+    display: flex;
+    width: 100%;
+  }
+  .sidebar ul li {
+    flex: 1;
+    text-align: center;
+  }
+
+  /* Result Table */
+  .result-section table {
+    font-size: 13px;
+  }
+}
+
+/* Medium devices (577px – 992px) */
+@media (min-width: 577px) and (max-width: 992px) {
+  .navbar h2, 
+  .navbar-section h4 {
+    font-size: 20px;
+  }
+
+  .loginpage .mainpage {
+    padding: 30px;
+  }
+}
+
+/* Large devices (993px and above) */
+@media (min-width: 993px) {
+  .navbar h2, 
+  .navbar-section h4 {
+    font-size: 24px;
+  }
+}

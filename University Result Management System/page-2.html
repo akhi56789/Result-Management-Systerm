@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check Student Result</title>
+  <link rel="stylesheet" href="./Css/Style.css">
+  <link rel="stylesheet" href="./Css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h2>🎓 Sylhet International University</h2>
+    <button class="logout-btn" onclick="window.location.href='index.html'">Logout</button>
+  </header>
+
+  <!-- Search Section -->
+  <section class="search-section">
+    <h3>Check Your Result</h3>
+    <form id="resultForm">
+      <input type="text" id="roll" placeholder="Enter Roll Number" required>
+      <input type="text" id="season" placeholder="Season (e.g. Spring 2023)" required>
+      <input type="text" id="department" placeholder="Department (e.g. CSE)" required>
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <!-- Result Section -->
+  <section class="result-section" id="resultSection" style="display:none;">
+    <h3>Result Sheet</h3>
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>Course Code</th>
+          <th>Course Title</th>
+          <th>Credit</th>
+          <th>Grade</th>
+          <th>GPA</th>
+        </tr>
+      </thead>
+      <tbody>
+     
+      </tbody>
+    </table>
+
+    <div class="action-btns">
+      <button onclick="printResult()">🖨 Print</button>
+      <button onclick="downloadPDF()">⬇ Download PDF</button>
+      <button onclick="downloadExcel()">⬇ Download Excel</button>
+    </div>
+  </section>
+
+  <!-- JS Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="./Js/Script.js"></script>
+
+
+</body>
+</html>

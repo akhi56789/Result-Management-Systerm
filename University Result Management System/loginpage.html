@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International University</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="./Assets/Image/Fav.png">
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="./Css/bootstrap.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./Css/Style.css">
+  <link rel="stylesheet" href="./Css/responsive.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar-section">
+    <div class="container text-center">
+      <div class="nav-logo mb-2">
+        <img src="./Assets/Image/Logo.png" alt="University Logo" width="60">
+      </div>
+      <div class="nav-heading">
+        <h4>Sylhet International University</h4>
+      </div>
+    </div>
+  </header>
+
+  <!-- Login Page -->
+  <section class="loginpage">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-6">
+          <div class="mainpage p-4">
+            
+            <!-- Login Form -->
+            <div class="loginform">
+              <div class="form-icon text-center mb-3">
+                <img src="./Assets/Image/logo.png" alt="Form Logo" width="60">
+              </div>
+              <div class="form-text text-center mb-3">
+                <h4>Login</h4>
+              </div>
+              <form onsubmit="login(event)">
+                <label for="ID" class="form-label">ID</label>
+                <input type="text" id="ID" class="form-control mb-3" placeholder="Student ID (S...) or Teacher ID (T...)" required>
+
+                <label for="Pass" class="form-label">Password</label>
+                <input type="password" id="Pass" class="form-control mb-3" placeholder="Write Your Password" required>
+
+                <div class="form-btn">
+                  <button type="submit" class="btn btn-primary w-100">Log in</button>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="clg-logo mb-2 ml-23">
+        <img src="./Assets/Image/logo.png" alt="Footer Logo" width="50">
+      </div>
+
+      <ul class="social-icons d-flex mb-2">
+        <li ><a href="#"><img src="./Assets/Image/Fb-icon.png" alt="Facebook" width="20"></a></li>
+        <li class="ms-3"><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" width="20"></a></li>
+      </ul>
+       <div class="copyright">
+        <h5>© All Rights Reserved by Aklima</h5> 
+      </div>
+
+
+
+    <div class="menu">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+      </ul>
+    </div>
+      
+    </div>
+  </footer>
+
+  <!-- JS -->
+   <script src="./Js/Script.js"></script>
+</body>
+</html>
+     

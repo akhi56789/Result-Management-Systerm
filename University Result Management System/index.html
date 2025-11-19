@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sylhet International University</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+  --orange: #ff6a00;
+  --dark: #111;
+  --light: #fff;
+  --muted: #6b7280;
+  --radius: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo img{
+  width: 40px;
+}
+
+a{
+  text-decoration: none;
+}
+/* Reset */
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--dark);
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(135deg, #3a4455, #2e3a52);;
+  color: white;
+  padding: 8px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo span {
+  color: #fff8d9;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .5s;
+}
+
+.nav-links a:hover {
+  color:var(--orange);
+transition: .5s;
+}
+
+
+.login-btn {
+  background: white;
+  color: var(--orange);
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+.login-btn:hover{
+  background-color: var(--orange);
+  transition: .5s;
+  color: var(--light);
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://www.siu.edu.bd/siu/img/siu_campus.jpg') center/cover no-repeat;
+  position: relative;
+  height: 80vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+ 
+}
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+.hero-content span {
+  color: var(--orange);
+}
+.hero-content p{
+  width: 500px;
+  margin: 0 auto;
+
+}
+.btn {
+  margin-top: 26px;
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+}
+.orange-btn {
+  background: var(--orange);
+  color: white;
+  font-weight: 600;
+}
+.hero button:hover{
+  background-color: #181f2b;
+  color: var(--light);
+  transition: .5s;
+}
+/* About */
+.about {
+  padding: 80px 0;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+.about img {
+  border-radius: var(--radius);
+  width: 100%;
+}
+
+/* Programs */
+.programs {
+  background: #fff8f2;
+  padding: 80px 0;
+  text-align: center;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card img {
+  width: 100%;
+  border-radius: var(--radius);
+  margin-bottom: 15px;
+}
+
+/* Campus Life */
+.campus {
+  padding: 80px 0;
+}
+.campus-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+.campus img {
+  border-radius: var(--radius);
+  width: 100%;
+}
+
+/* Contact */
+.contact {
+  background: #fff8f2;
+  padding: 80px 0;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact input, .contact textarea {
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid #ddd;
+}
+
+/* Footer */
+.footer {
+background: linear-gradient(135deg, #181f2b, #2e3a52);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: var(--radius);
+  width: 300px;
+  text-align: center;
+}
+.close {
+  float: right;
+  cursor: pointer;
+}
+.modal-content input {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.contact  button:hover{
+  background-color: var(--dark);
+  color: var(--light);
+  transition: .5s;
+}
+
+</style>
+
+
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <h2 class="logo"><img src="./Assets/Image/logo.png" alt=""></span></h2>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#campus">Campus Life</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="./loginpage.html" id="loginBtn" class="btn login-btn">Login</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Welcome to <span>Syleht International University</span></h1>
+      <p>Sylhet International University inspires innovation, nurtures talent, and builds the next generation of global leaders through excellence in education and research</p>
+      <button class="btn orange-btn" id="explore">Explore Programs</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div>
+        <h2>About Us</h2>
+        <p>
+          Syleht International University is a world-class institution dedicated to academic excellence and global innovation.
+          We prepare students to meet the challenges of tomorrow through research, creativity, and community.
+        </p>
+        <ul>
+          <li>200+ Degree Programs</li>
+          <li>International Partnerships</li>
+          <li>Award-Winning Faculty</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600" alt="University building">
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="programs">
+    <div class="container">
+      <h2>Our Top Programs</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500" alt="Computer Science">
+          <h3>Computer Science</h3>
+          <p>Learn coding, AI, data science, and problem-solving from industry experts.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=500" alt="Business Management">
+          <h3>Business Management</h3>
+          <p>Develop strong leadership and strategic management skills for the modern world.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=500" alt="Design & Media">
+          <h3>Design & Media</h3>
+          <p>Master the art of creativity with our hands-on design and media programs.</p>
+        </div>
+          <div class="card">
+          <img src="https://i.ibb.co.com/GfhfsX5f/image-908.png">
+          <h3>Art</h3>
+          <p>Master the art of creativity with our hands-on design and media programs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus Life Section -->
+  <section id="campus" class="campus">
+    <div class="container campus-grid">
+      <img src="https://www.siu.edu.bd/siu/img/slide_img/004.jpg" alt="Campus life">
+      <div>
+        <h2>Campus Life</h2>
+        <p>
+          Our vibrant campus offers modern facilities, diverse clubs, and engaging cultural events.
+          We believe in learning beyond classrooms.
+        </p>
+        <ul>
+          <li>Smart Classrooms</li>
+          <li>Digital Library</li>
+          <li>Student Clubs & Festivals</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contact Us</h2>
+        <p>Have questions? Reach our admissions team anytime.</p>
+        <p><strong>Email:</strong>Sylhetinternationaluniversity@gmail.com</p>
+        <p><strong>Phone:</strong> +880 017 ********</p>
+      </div>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button class="btn orange-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Sylhet International University. All rights reserved.</p>
+  </footer>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2>Login</h2>
+      <form>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn orange-btn">Login</button>
+      </form>
+    </div>
+  </div>
+
+<script>
+document.getElementById("explore").addEventListener("click", function() {
+  document.getElementById("about").scrollIntoView({
+    behavior: "smooth"
+  });
+});
+</script>
+</body>
+</html>

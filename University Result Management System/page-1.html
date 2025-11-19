@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="./Css/Style.css">
+  <link rel="stylesheet" href="./Css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-logo">🎓 Sylhet International University</div>
+    <button class="logout-btn" onclick="window.location.href='index.html'">Logout</button>
+  </header>
+
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <ul>
+        <li class="active" data-section="results">📊 Student Results</li>
+        <li data-section="addResult">➕ Add Result</li>
+        <li data-section="profile">👤 Profile</li>
+        <li data-section="settings">⚙️ Settings</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+      <!-- Student Results -->
+      <section id="results" class="section active">
+        <h2>Student Result Sheet</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Course</th>
+              <th>GPA</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="resultTable">
+            <tr>
+              <td>2023001</td>
+              <td>Rahim Ahmed</td>
+              <td>CSE-101</td>
+              <td>3.85</td>
+              <td class="pass">Pass</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Add Result -->
+     <section id="addResult" class="section">
+  <h2 class="section-title">Add New Result</h2>
+  <div class="result-card">
+    <form id="addResultForm">
+      <div class="form-group">
+        <label for="studentId">Student ID</label>
+        <input type="text" id="studentId" placeholder="Enter Student ID" required>
+      </div>
+      <div class="form-group">
+        <label for="studentName">Name</label>
+        <input type="text" id="studentName" placeholder="Enter Name" required>
+      </div>
+      <div class="form-group">
+        <label for="course">Course Code</label>
+        <input type="text" id="course" placeholder="Enter Course Code" required>
+      </div>
+      <div class="form-group">
+        <label for="gpa">GPA</label>
+        <input type="number" step="0.01" id="gpa" placeholder="Enter GPA" required>
+      </div>
+      <div class="form-actions">
+        <button type="submit" class="btn-save">💾 Save Result</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+
+
+      <!-- Profile -->
+      <section id="profile" class="section">
+        <h2>Teacher Profile</h2>
+        <p><b>Name:</b> Ms Akhi</p>
+        <p><b>Email:</b> AkhiMedam@gmail.com</p>
+      </section>
+
+      <!-- Settings -->
+      <section id="settings" class="section">
+        <h2>Settings</h2>
+        <label><input type="checkbox"> Notifications</label>
+      </section>
+    </main>
+  </div>
+
+  <script src="./Js/Script.js"></script>
+</body>
+</html>
